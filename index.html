@@ -1,49 +1,64 @@
- <!DOCTYPE html>
-<html>
-  <head>
-    
-    <title>Ameenah's Personal Website</title>
-    <meta charset="utf-8" />
-	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Header stuff goes here! (this is a comment) -->
+        <title>Home</title>
+        <!-- Bootstrap CSS CDN -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+        <!-- This line imports your CSS file -->
+        <link rel="stylesheet" href="../resources/css/styles.css">
+    </head>
+    <!-- <header> Ameenah Razi header </header> -->
 
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
-
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-
-    <!-- Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Teachers:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
-    
-  </head>
-  
-  <body>
-
-    <nav>
-      <ul>
-        <li>
-          <a href="index.html">Home</a>
-        </li>
-        <li>
-          <a href="portfolio.html">Portfolio</a>
-        </li>
-	<li>
-		<a href="contact.html">Contact Me</a>
-	</li>
-      </ul>
+    <!-- Code altered from https://getbootstrap.com/docs/5.3/components/navbar/#nav -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand">Ameenah Razi</a>
+            <div class="navbar-nav">
+                <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                <a class="nav-link" href="projects.html">Projects</a>
+                <a class="nav-link" href="hobbies.html">Hobbies</a>
+                <a class="nav-link" href="resume.html">Resume</a>
+            </div>
+        </div>
     </nav>
     
-    <header>
-      <h1>Ameenah Razi</h1>
-    </header>
+    <body>
+        <!-- The body of your webpage goes here! -->
+        <div class="splitcontainer">
+            <!-- Left: image -->
+            <div class="image-side">
+                <img src="../resources/img/ARaziHeadshot_17NOV2025.jpg" alt="A woman wearing a red shirt, blue hijab, and black round glasses smiles at the camera against a plain white background." class="headshot">
+            </div>
+            
+            <!-- right: text -->
+            <div class="text-side">
+                <h1>Welcome to my website!</h1>
+                <p>My name is Ameenah Razi, and I am a junior studying computer science at the University of Colorado Boulder. Welcome to my website!</p>
+                <p>I am interested in the following fields:</p>
+                <ul>
+                    <li>Synthetic Biology</li>
+                    <li>Data Science</li>
+                    <li>Web Development</li>
+                </ul>
+            </div>
+        </div>
 
-    <main>
-      <img src="assets/ImageOfMe.jpg" alt="A picture of me smiling at the camera. I am wearing a blue unbuttoned shirt with a white t-shirt underneath, a navy blue hijab, jeans, blue shoes with white heels, and black glasses. I am holding a white map in my hands. Behind me is a white curved wall and a white railing, and the floor has large white tiles.">
-      <p id="introText">I am a first-year computer science and computational biology student at the University of Colorado Boulder. I aim to work in bioinformatics after earning my master’s degree in computer science. I am skilled in many programming languages, including Python, JavaScript, HTML, CSS, and Swift, and I am currently learning C++. I am also proficient in Spanish. Outside of school, I enjoy reading, writing, and crocheting.</p>
-    </main>
-    
-  </body>
+    <!-- JavaScript Bootstrap link-->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    </body>
+
+    <!-- Code altered from https://getbootstrap.com/docs/5.3/components/navbar/#nav -->
+    <footer class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand">Ameenah Razi</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="mailto:ameenah.razi@colorado.edu">ameenah.razi@colorado.edu</a>
+                <a class="nav-link" href="https://www.linkedin.com/in/ameenah-razi/">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
 </html>
